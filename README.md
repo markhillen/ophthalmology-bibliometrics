@@ -17,6 +17,11 @@ Modes: `gui` (interactive) · `analyze` (CLI pipeline, forwards flags to the
 engine) · `enrich` (OpenAlex lookup). Each topic keeps its own cache and output
 under `data/<topic>/`.
 
+> **First run:** a fresh clone ships no dataset — build one per topic with the
+> *Full refresh* commands below (or `run.py <topic> analyze --refresh`), then the
+> GUI loads instantly from that topic's cache.
+
+
 ## Full refresh for a topic (fresh data)
 
 ```bash
